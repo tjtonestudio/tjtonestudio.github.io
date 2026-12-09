@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TJ Tone Studio: free music learning tools</title>
+<meta name="description" content="Free, hands-on music learning tools from TJ Tone Studio. Hear tuning, harmonics, intervals and temperament for yourself, right in your browser.">
+<link rel="canonical" href="https://tjtonestudio.github.io/">
+<meta name="theme-color" content="#3d4fd6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TJ Tone Studio">
+<meta property="og:title" content="TJ Tone Studio: free music learning tools">
+<meta property="og:description" content="Free, hands-on music learning tools. Hear tuning, harmonics, intervals and temperament for yourself, right in your browser.">
+<meta property="og:url" content="https://tjtonestudio.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233d4fd6'/%3E%3Cpath d='M4 16q3-8 6 0t6 0 6 0 6 0' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"TJ Tone Studio","url":"https://tjtonestudio.github.io/","description":"Free, hands-on music learning tools."}
+</script>
+<style>
+/* TJ Tone Studio home page. Same look as Interval Lab. One file, no outside requests. */
+:root {
+  --bg: #f7f4ee; --surface: #ffffff; --ink: #1e1d2b; --muted: #5d6070; --line: #e3ddd1; --learn: #eef2fb;
+  --t0: #3d4fd6; --t1: #d9572c; --t2: #13865a; --t3: #a23cc4; --on-c: #ffffff;
+  --body: ui-rounded, "SF Pro Rounded", "Nunito", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #13131b; --surface: #1c1c27; --ink: #ecebf3; --muted: #a4a4b8; --line: #32324a; --learn: #1f2236;
+  --t0: #8d9aff; --t1: #ff9466; --t2: #46c98f; --t3: #d38bf0; --on-c: #13131b;
+  color-scheme: dark } }
+* { box-sizing: border-box }
+html { -webkit-text-size-adjust: 100% }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 var(--body);
+  padding: max(14px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) 48px max(16px, env(safe-area-inset-left, 0px)) }
+.wrap { max-width: 900px; margin: 0 auto; display: grid; gap: 18px }
+a { color: var(--t0); font-weight: 700; text-underline-offset: 3px }
+:focus-visible { outline: 3px solid var(--t0); outline-offset: 3px }
+h1, h2, h3, p, ul { margin: 0 }
+.hero { background: var(--learn); border-left: 6px solid var(--t0); border-radius: 22px; padding: 26px 24px; display: grid; gap: 12px }
+.brand { display: flex; align-items: center; gap: 12px }
+.brand svg { flex: none }
+h1 { font-size: 2.1rem; line-height: 1.15 }
+.hero p { max-width: 62ch }
+h2 { font-size: 1.35rem }
+.tools { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) }
+.tool { background: var(--surface); border: 1px solid var(--line); border-top: 6px solid var(--c, var(--t0)); border-radius: 22px; padding: 18px 20px; display: grid; gap: 10px; align-content: start }
+.tool h3 { font-size: 1.3rem }
+.tool ul { padding-left: 1.2rem; display: grid; gap: 4px; color: var(--muted) }
+.tool .go { justify-self: start; display: inline-flex; align-items: center; min-height: 48px; padding: 8px 22px; border-radius: 999px; background: var(--c, var(--t0)); color: var(--on-c); text-decoration: none; margin-top: 4px }
+.tool.soon { border-style: dashed; border-top-style: solid; color: var(--muted) }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 18px 22px; display: grid; gap: 10px }
+.muted { color: var(--muted) }
+footer { color: var(--muted); font-size: .85rem; text-align: center }
+footer a { color: inherit }
+@media (max-width: 560px) { body { font-size: 17px } h1 { font-size: 1.7rem } .hero { padding: 20px 16px } .panel, .tool { padding: 14px; border-radius: 18px } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="brand">
+      <svg width="48" height="48" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#3d4fd6"/><path d="M4 16q3-8 6 0t6 0 6 0 6 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>
+      <h1>TJ Tone Studio</h1>
+    </div>
+    <p>Free music learning tools you can hear. Each one runs right in your browser, with nothing to install and no sign-up, so it works on a school Chromebook, an iPad or a phone.</p>
+  </header>
+
+  <main class="wrap" style="padding:0">
+    <h2>Tools</h2>
+    <div class="tools">
+      <!-- To add a new project: copy one <article class="tool"> block below, change the name, the
+           short description, the three points, the link and (optionally) the color in style="--c: ...".
+           Then add the project's address to sitemap.xml. -->
+      <article class="tool" style="--c: var(--t0)">
+        <h3>Interval Lab</h3>
+        <p>Hear how simple number ratios make music. Built for grades 6–12 music classes, and useful for anyone learning theory or tuning.</p>
+        <ul>
+          <li>Tune by ear and hear the beats disappear</li>
+          <li>Build the harmonic series and see intervals as ratios</li>
+          <li>Compare just intonation with equal temperament</li>
+        </ul>
+        <a class="go" href="/interval-lab/">Open Interval Lab</a>
+      </article>
+
+      <article class="tool soon" style="--c: var(--t2)">
+        <h3>More tools on the way</h3>
+        <p>New ear training and tuning tools will show up here as they're ready.</p>
+      </article>
+    </div>
+  </main>
+
+  <section class="panel">
+    <h2>About</h2>
+    <p>TJ Tone Studio is made by Ivan to help students and musicians hear the ideas behind music theory instead of only reading about them. Every tool is free to use. Some pages may show ads when you're online, which help keep them free.</p>
+    <p>Questions or ideas? Email <a href="mailto:tj.tonestudio219@gmail.com">tj.tonestudio219@gmail.com</a>.</p>
+  </section>
+
+  <footer>TJ Tone Studio · Made by Ivan · © 2026 · <a href="/privacy.html">Privacy</a></footer>
+</div>
+</body>
+</html>
