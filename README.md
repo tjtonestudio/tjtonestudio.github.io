@@ -9,10 +9,11 @@ Each tool lives in its own repository in this organization and is published unde
 - `index.html`: the home page. To add a new tool, copy one `<article class="tool">` block, change its text and link, and add the tool's address to `sitemap.xml`.
 - `privacy.html`: the privacy policy for the whole site.
 - `robots.txt` and `sitemap.xml`: help search engines find every page.
+- `ads.txt`: tells ad buyers which AdSense account may sell ads on this site.
 
-## Ads (not set up yet)
-Once Google AdSense approves `tjtonestudio.github.io`, add a file named `ads.txt` here with the one line AdSense gives you. It looks like
-`google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0`, with your own publisher number in place of the X's.
-It must sit at the root of this repository so it's served at https://tjtonestudio.github.io/ads.txt.
+## Ads
+- `ads.txt` lists TJ Tone Studio's Google AdSense publisher ID (pub-3997256464112925). It has to stay at the root of this repository so it's served at https://tjtonestudio.github.io/ads.txt.
+- `index.html` loads Google's ad code in its `<head>` (this is also how AdSense checks the site), and asks for non-personalized ads only.
+- Each tool, like Interval Lab, turns on its own ads separately once it has an ad slot ID.
 
 Made by Ivan · © 2026
